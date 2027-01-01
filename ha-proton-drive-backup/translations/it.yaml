@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Cartella di Proton Drive
     description: Cartella, sotto la radice di Proton Drive, in cui salvare i backup. Usa / per le sottocartelle, es. backups/ha. Usa una cartella dedicata solo a questo.
+  proton_root:
+    name: Posizione Drive
+    description: Quale parte di Proton Drive contiene la cartella dei backup. I miei file (privato) è il disco del tuo account; Condivisi con me è una cartella condivisa con l'account connesso.
   proton_cli_path:
     name: Percorso della CLI proton-drive
     description: Percorso della CLI di Proton Drive inclusa.

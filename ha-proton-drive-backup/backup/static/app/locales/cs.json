@@ -290,6 +290,8 @@
   "setting.proton_drive_timeout_seconds.label": "Časový limit CLI (sekundy)",
   "setting.proton_folder_name.help": "Složka ve vašem Proton Drive, kam se ukládají zálohy. Pro vnořené složky použijte /, např. backups/ha.",
   "setting.proton_folder_name.label": "Cesta ke složce v Protonu",
+  "setting.proton_root.help": "Která část Proton Drive obsahuje složku záloh: vaše vlastní soubory (Moje soubory) nebo složka sdílená s přihlášeným účtem.",
+  "setting.proton_root.label": "Umístění na Drive",
   "setting.proton_transfer_timeout_seconds.help": "Jak dlouho čekat na jedno nahrání nebo stažení.",
   "setting.proton_transfer_timeout_seconds.label": "Časový limit přenosu (sekundy)",
   "setting.require_login.label": "Vyžadovat přihlášení do Home Assistantu",

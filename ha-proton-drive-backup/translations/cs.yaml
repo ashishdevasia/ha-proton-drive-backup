@@ -108,6 +108,9 @@ configuration:
   proton_folder_name:
     name: Složka v Proton Drive
     description: Složka v kořeni Proton Drive, kam se ukládají zálohy. Pro vnořené složky použijte /, např. backups/ha. Použijte složku, která slouží jen pro zálohy.
+  proton_root:
+    name: Umístění na Drive
+    description: Která část Proton Drive obsahuje složku záloh. Moje soubory (soukromé) je disk vašeho účtu; Sdílené se mnou je složka sdílená s přihlášeným účtem.
   proton_cli_path:
     name: Cesta k proton-drive CLI
     description: Cesta k přibalenému Proton Drive CLI.

@@ -290,6 +290,8 @@
   "setting.proton_drive_timeout_seconds.label": "Тайм-аут CLI (секунди)",
   "setting.proton_folder_name.help": "Папка у вашому Proton Drive, де зберігаються копії. Використовуйте / для вкладених папок, напр. backups/ha.",
   "setting.proton_folder_name.label": "Шлях до папки в Proton",
+  "setting.proton_root.help": "Яка частина Proton Drive містить папку копій: ваші власні файли (Мої файли) або папка, спільна для ввійденого облікового запису.",
+  "setting.proton_root.label": "Розташування на Drive",
   "setting.proton_transfer_timeout_seconds.help": "Скільки чекати на одне вивантаження чи завантаження.",
   "setting.proton_transfer_timeout_seconds.label": "Тайм-аут передавання (секунди)",
   "setting.require_login.label": "Вимагати вхід у Home Assistant",

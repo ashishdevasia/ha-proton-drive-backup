@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "Délai du CLI (secondes)",
   "setting.proton_folder_name.help": "Dossier de votre Proton Drive où sont stockées les sauvegardes. Utilisez / pour les sous-dossiers, ex. sauvegardes/ha.",
   "setting.proton_folder_name.label": "Dossier Proton",
+  "setting.proton_root.help": "Quelle partie de Proton Drive contient le dossier de sauvegarde : vos propres fichiers (Mes fichiers) ou un dossier partagé avec le compte connecté.",
+  "setting.proton_root.label": "Emplacement Drive",
   "setting.proton_transfer_timeout_seconds.help": "Temps d'attente maximal d'un envoi ou d'un téléchargement.",
   "setting.proton_transfer_timeout_seconds.label": "Délai de transfert (secondes)",
   "setting.require_login.label": "Exiger la connexion Home Assistant",

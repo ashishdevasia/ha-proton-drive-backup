@@ -27,6 +27,19 @@ async def test_checkauth_true_on_json(tmp_path):
     assert cli.isAuthenticated() is True
 
 
+async def test_checkauth_probes_list_on_configured_root(tmp_path):
+    # checkAuth must probe with `list`, not `info`: `info` can't open the bare
+    # "/shared-with-me" root (it needs a concrete shared-item name and reports
+    # "Root node not found"), so the probe has to read whatever section
+    # proton_root points at. An empty listing still proves a working session.
+    binary = write_script(tmp_path, 'echo "[]"\n')
+    cli = make_cli(tmp_path, binary)
+    cli.config.override(Setting.PROTON_ROOT, "/shared-with-me")
+    assert await cli.checkAuth() is True
+    lines = args_log(tmp_path)
+    assert any(line.startswith("filesystem list /shared-with-me") for line in lines)
+
+
 async def test_json_flag_is_appended_after_command(tmp_path):
     binary = write_script(tmp_path, 'echo "{}"\n')
     cli = make_cli(tmp_path, binary)

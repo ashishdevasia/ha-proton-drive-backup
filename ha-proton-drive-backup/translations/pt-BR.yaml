@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Pasta do Proton Drive
     description: Pasta, na raiz do Proton Drive, onde os backups ficam. Use / para subpastas, ex. backups/ha. Use uma pasta só para isso.
+  proton_root:
+    name: Local do Drive
+    description: Qual parte do Proton Drive contém a pasta de backups. Meus arquivos (privado) é o disco da sua conta; Compartilhado comigo é uma pasta compartilhada com a conta conectada.
   proton_cli_path:
     name: Caminho da CLI proton-drive
     description: Caminho da CLI do Proton Drive que vem junto.

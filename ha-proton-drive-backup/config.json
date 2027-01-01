@@ -60,6 +60,7 @@
     "confirm_multiple_deletes": "bool?",
 
     "enable_proton_upload": "bool?",
+    "proton_root": "list(/my-files|/shared-with-me)?",
     "proton_folder_name": "str?",
     "proton_cli_path": "str?",
     "proton_data_path": "str?",

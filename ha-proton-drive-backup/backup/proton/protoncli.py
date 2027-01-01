@@ -17,9 +17,6 @@ from .exceptions import (ProtonError, ProtonNotAuthenticated,
 
 logger = getLogger(__name__)
 
-# The Proton Drive CLI exposes the user's drive under this virtual root.
-PROTON_ROOT = "/my-files"
-
 NOT_LOGGED_IN = "You need to login first"
 SESSION_LOAD_FAILED = "Failed to load session from secrets"
 
@@ -121,6 +118,12 @@ class ProtonCli:
         env.setdefault("XDG_DATA_HOME", os.path.join(data_path, ".local", "share"))
         env.setdefault("XDG_CONFIG_HOME", os.path.join(data_path, ".config"))
         return env
+
+    def _proton_root(self) -> str:
+        # The Drive section under which backups live: "/my-files" (the signed-in
+        # user's own files, the default) or "/shared-with-me" (a folder shared
+        # with that account).
+        return self.config.get(Setting.PROTON_ROOT) or Setting.PROTON_ROOT.default()
 
     async def _run(self, args: List[str], timeout: Optional[float] = None,
                    check: bool = True) -> "ProtonResult":
@@ -277,9 +280,16 @@ class ProtonCli:
             self._auth_checked = True
             return self._authenticated
         try:
-            result = await self._run_json(["filesystem", "info", PROTON_ROOT])
-            # Exit-0 with no payload is not proof of a session.
-            self._authenticated = bool(result)
+            # Probe with `list`, not `info`: `info` can't open the bare
+            # "/shared-with-me" section root (it needs a concrete shared-item
+            # name and would report "Root node not found"), which made the auth
+            # check fail even though the session was fine. `list <root>` is a
+            # documented way to read both "/my-files" and "/shared-with-me".
+            # Reaching here means the command exited 0, i.e. a session that can
+            # read the configured root — so an empty listing still counts as
+            # authenticated.
+            await self._run_json(["filesystem", "list", self._proton_root()])
+            self._authenticated = True
             self._auth_warning = None
         except ProtonNotAuthenticated:
             self._authenticated = False

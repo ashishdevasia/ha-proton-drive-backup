@@ -112,6 +112,7 @@ class Setting(Enum):
     # Proton Drive (CLI backend)
     MAX_BACKUPS_IN_PROTON_DRIVE = "max_backups_in_proton_drive"
     ENABLE_PROTON_UPLOAD = "enable_proton_upload"
+    PROTON_ROOT = "proton_root"
     PROTON_FOLDER_NAME = "proton_folder_name"
     PROTON_CLI_PATH = "proton_cli_path"
     PROTON_DATA_PATH = "proton_data_path"
@@ -146,6 +147,9 @@ _DEFAULTS = {
     Setting.MAX_BACKUPS_IN_PROTON_DRIVE: 4,
     Setting.ENABLE_PROTON_UPLOAD: True,
     Setting.PROTON_FOLDER_NAME: "Home Assistant Backups",
+    # The Drive root backups live under: the user's own files, or a folder
+    # shared with the authenticated account.
+    Setting.PROTON_ROOT: "/my-files",
     Setting.PROTON_CLI_PATH: "/usr/bin/proton-drive",
     Setting.PROTON_DATA_PATH: "/data/proton",
     Setting.PROTON_DRIVE_TIMEOUT_SECONDS: 180,
@@ -373,6 +377,7 @@ _CONFIG = {
 
     Setting.MAX_BACKUPS_IN_PROTON_DRIVE: "int(0,)?",
     Setting.ENABLE_PROTON_UPLOAD: "bool?",
+    Setting.PROTON_ROOT: "list(/my-files|/shared-with-me)?",
     Setting.PROTON_FOLDER_NAME: "str?",
     Setting.PROTON_CLI_PATH: "str?",
     Setting.PROTON_DATA_PATH: "str?",

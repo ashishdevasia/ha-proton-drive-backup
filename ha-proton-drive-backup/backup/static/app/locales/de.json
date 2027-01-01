@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "CLI-Timeout (Sekunden)",
   "setting.proton_folder_name.help": "Ordner in deinem Proton Drive, in dem Backups gespeichert werden. Mit / verschachtelst du Ordner, z. B. backups/ha.",
   "setting.proton_folder_name.label": "Proton-Ordnerpfad",
+  "setting.proton_root.help": "In welchem Bereich von Proton Drive der Backup-Ordner liegt: in deinen eigenen Dateien (Eigene Dateien) oder in einem Ordner, der mit dem angemeldeten Konto geteilt wird.",
+  "setting.proton_root.label": "Drive-Speicherort",
   "setting.proton_transfer_timeout_seconds.help": "Wie lange auf einen einzelnen Upload oder Download gewartet wird.",
   "setting.proton_transfer_timeout_seconds.label": "Übertragungs-Timeout (Sekunden)",
   "setting.require_login.label": "Home-Assistant-Anmeldung verlangen",

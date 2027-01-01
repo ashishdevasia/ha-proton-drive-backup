@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Proton-Drive-Ordner
     description: Ordner unter dem Hauptverzeichnis von Proton Drive, in dem Backups gespeichert werden. Mit / verschachtelst du Ordner, z. B. backups/ha. Nimm dafür einen eigenen Ordner.
+  proton_root:
+    name: Drive-Speicherort
+    description: Welcher Bereich von Proton Drive den Backup-Ordner enthält. Eigene Dateien (privat) ist dein eigenes Konto-Laufwerk; Mit mir geteilt ist ein mit dem angemeldeten Konto geteilter Ordner.
   proton_cli_path:
     name: Pfad zur proton-drive-CLI
     description: Pfad zur mitgelieferten Proton-Drive-CLI.

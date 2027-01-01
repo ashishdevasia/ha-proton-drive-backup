@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Папка в Proton Drive
     description: Папка в корені Proton Drive, де зберігаються копії. Використовуйте / для вкладених папок, напр. backups/ha. Краще виділіть для копій окрему папку.
+  proton_root:
+    name: Розташування на Drive
+    description: Яка частина Proton Drive містить папку копій. Мої файли (приватні) — це диск вашого облікового запису; Спільне зі мною — це папка, спільна для ввійденого облікового запису.
   proton_cli_path:
     name: Шлях до proton-drive CLI
     description: Шлях до вбудованого Proton Drive CLI.

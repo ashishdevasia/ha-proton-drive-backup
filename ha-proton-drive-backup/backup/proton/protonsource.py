@@ -20,7 +20,7 @@ from ..model.protonbackup import (ProtonBackup, PROP_TYPE, PROP_VERSION,
 from ..util import GlobalInfo
 from ..time import Time
 from ..logger import getLogger
-from .protoncli import ProtonCli, PROTON_ROOT
+from .protoncli import ProtonCli
 from .exceptions import ProtonNotAuthenticated, ProtonTimeout, ProtonError
 from .localstream import LocalFileStream
 
@@ -168,7 +168,7 @@ class ProtonSource(BackupDestination, Startable):
         return "/".join(self.folderSegments())
 
     def folderPath(self) -> str:
-        return PROTON_ROOT + "/" + self.folderName()
+        return self._proton_root() + "/" + self.folderName()
 
     async def _ensureFolder(self) -> str:
         # Returns the ensured path.  Callers must use the return value rather
@@ -184,10 +184,10 @@ class ProtonSource(BackupDestination, Startable):
             # latched path always come from the same value, even if the setting
             # changed while we waited for the lock.
             segments = self.folderSegments()
-            target = PROTON_ROOT + "/" + "/".join(segments)
+            target = self._proton_root() + "/" + "/".join(segments)
             if self._ensured_path == target:
                 return target
-            current = PROTON_ROOT
+            current = self._proton_root()
             for segment in segments:
                 current = await self._ensureChildFolder(current, segment)
             self._ensured_path = current
@@ -761,6 +761,13 @@ class ProtonSource(BackupDestination, Startable):
         path = os.path.join(base, "tmp")
         os.makedirs(path, exist_ok=True)
         return path
+
+    def _proton_root(self) -> str:
+        # The Drive section under which the backup folder lives: "/my-files"
+        # (the signed-in user's own files, the default) or "/shared-with-me" (a
+        # folder shared with that account).  Folders can only be created (and
+        # files written) under these two sections.
+        return self.config.get(Setting.PROTON_ROOT) or Setting.PROTON_ROOT.default()
 
     def _checkStagingSpace(self, size: int) -> None:
         # Refuse to stage if the temp volume can't hold the archive (plus a small
