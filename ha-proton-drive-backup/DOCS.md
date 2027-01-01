@@ -66,11 +66,15 @@ Backup names are never translated.
   in the trash (say, a same-named item is already there) it errs on the side
   of leaving it, so the trash can still grow a little in rare cases.
 - `proton_folder_name` (default `Home Assistant Backups`): the folder created
-  under Proton Drive's `/my-files` root. May be a nested path separated by `/`
-  (e.g. `backups/ha` creates `backups` and `ha` inside it); each missing level is
-  created as needed. Backups live in the last (leaf) folder. See
+  under the Proton Drive root (see `proton_root`). May be a nested path separated
+  by `/` (e.g. `backups/ha` creates `backups` and `ha` inside it); each missing
+  level is created as needed. Backups live in the last (leaf) folder. See
   [How backups are stored](#how-backups-are-stored) — this folder is managed by
   the app.
+- `proton_root` (default `/my-files`): which part of Proton Drive the backup
+  folder lives in. `/my-files` is the signed-in account's own drive;
+  `/shared-with-me` stores backups in a folder shared with that account (e.g.
+  one owned by a second, personal account that the backup account can write to).
 - `proton_cli_path` (default `/usr/bin/proton-drive`): path to the bundled CLI.
 - `proton_data_path` (default `/data/proton`): where the CLI session, keyring,
   and temporary transfer files are stored.
@@ -129,12 +133,14 @@ Two things to know when any of these are set:
 
 ## How backups are stored
 
-`proton_folder_name` names the folder backups go in, relative to Proton Drive's
-`/my-files` root. A `/` (or `\`) nests folders: `backups/ha` means the folder
-`ha` inside the folder `backups`, and any level that doesn't exist yet is
-created. Each path segment is sanitised individually (leading `-` is stripped,
-and empty or all-dot segments like `.` and `..` are dropped); if nothing usable
-is left, the default `Home Assistant Backups` is used.
+`proton_folder_name` names the folder backups go in, relative to the Proton Drive
+root selected by `proton_root` — `/my-files` (the account's own files) by
+default, or `/shared-with-me` when a shared folder is selected. A `/` (or `\`)
+nests folders: `backups/ha` means the folder `ha` inside the folder `backups`,
+and any level that doesn't exist yet is created. Each path segment is sanitised
+individually (leading `-` is stripped, and empty or all-dot segments like `.`
+and `..` are dropped); if nothing usable is left, the default
+`Home Assistant Backups` is used.
 
 Each backup becomes two files in that folder:
 

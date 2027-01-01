@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "Timeout della CLI (secondi)",
   "setting.proton_folder_name.help": "Cartella del tuo Proton Drive in cui salvare i backup. Usa / per le sottocartelle, es. backups/ha.",
   "setting.proton_folder_name.label": "Percorso della cartella Proton",
+  "setting.proton_root.help": "Quale parte di Proton Drive contiene la cartella dei backup: i tuoi file (I miei file) o una cartella condivisa con l'account connesso.",
+  "setting.proton_root.label": "Posizione Drive",
   "setting.proton_transfer_timeout_seconds.help": "Quanto aspettare un singolo caricamento o download.",
   "setting.proton_transfer_timeout_seconds.label": "Timeout di trasferimento (secondi)",
   "setting.require_login.label": "Richiedi il login di Home Assistant",

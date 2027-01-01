@@ -110,6 +110,9 @@ configuration:
   proton_folder_name:
     name: Proton Drive folder
     description: Folder under Proton Drive's root where backups are stored. Use / to nest folders, e.g. backups/ha. Give it a folder of its own.
+  proton_root:
+    name: Drive location
+    description: Which part of Proton Drive holds the backup folder. My files (private) is your own account drive; Shared with me is a folder shared with the signed-in account.
   proton_cli_path:
     name: proton-drive CLI path
     description: Path to the bundled Proton Drive CLI.

@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Proton Drive-mapp
     description: Mapp under roten i Proton Drive där backuperna sparas. Använd / för undermappar, t.ex. backups/ha. Använd en mapp som bara är till för backuperna.
+  proton_root:
+    name: Plats på Drive
+    description: Vilken del av Proton Drive som innehåller backuppmappen. Mina filer (privat) är ditt kontos disk; Delad med mig är en mapp som delas med det inloggade kontot.
   proton_cli_path:
     name: Sökväg till proton-drive CLI
     description: Sökväg till den medföljande Proton Drive CLI.

@@ -110,6 +110,9 @@ configuration:
   proton_folder_name:
     name: Dossier Proton Drive
     description: Dossier à la racine de Proton Drive où les sauvegardes sont stockées. Utilisez / pour imbriquer des dossiers, ex. backups/ha. Utilisez un dossier dédié.
+  proton_root:
+    name: Emplacement Drive
+    description: Quelle partie de Proton Drive contient le dossier de sauvegarde. Mes fichiers (privé) est le disque de votre propre compte ; Partagé avec moi est un dossier partagé avec le compte connecté.
   proton_cli_path:
     name: Chemin du CLI proton-drive
     description: Chemin du CLI Proton Drive fourni avec le module.

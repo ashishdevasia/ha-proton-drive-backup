@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "CLI ടൈംഔട്ട് (സെക്കൻഡ്)",
   "setting.proton_folder_name.help": "ബാക്കപ്പുകൾ സൂക്ഷിക്കുന്ന Proton Drive ഫോൾഡർ. ഫോൾഡറിനുള്ളിൽ ഫോൾഡർ വേണമെങ്കിൽ / ഉപയോഗിക്കൂ, ഉദാ. backups/ha.",
   "setting.proton_folder_name.label": "Proton ഫോൾഡർ പാത്ത്",
+  "setting.proton_root.help": "ബാക്കപ്പ് ഫോൾഡർ സൂക്ഷിക്കുന്ന Proton Drive വിഭാഗം: നിങ്ങളുടെ സ്വന്തം ഫയലുകൾ (എന്റെ ഫയലുകൾ) അല്ലെങ്കിൽ അക്കൗണ്ടുമായി പങ്കിട്ട ഫോൾഡർ.",
+  "setting.proton_root.label": "Drive സ്ഥാനം",
   "setting.proton_transfer_timeout_seconds.help": "ഒരു അപ്‌ലോഡിനോ ഡൗൺലോഡിനോ എത്ര നേരം കാത്തിരിക്കണം.",
   "setting.proton_transfer_timeout_seconds.label": "ട്രാൻസ്ഫർ ടൈംഔട്ട് (സെക്കൻഡ്)",
   "setting.require_login.label": "Home Assistant ലോഗിൻ നിർബന്ധമാക്കൂ",

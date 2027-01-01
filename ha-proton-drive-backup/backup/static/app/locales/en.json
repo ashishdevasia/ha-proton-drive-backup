@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "CLI timeout (seconds)",
   "setting.proton_folder_name.help": "Folder in your Proton Drive where backups are stored. Use / to nest folders, e.g. backups/ha.",
   "setting.proton_folder_name.label": "Proton folder path",
+  "setting.proton_root.help": "Which part of Proton Drive holds the backup folder: your own files (My files) or a folder shared with the signed-in account.",
+  "setting.proton_root.label": "Drive location",
   "setting.proton_transfer_timeout_seconds.help": "How long to wait for a single upload/download transfer.",
   "setting.proton_transfer_timeout_seconds.label": "Transfer timeout (seconds)",
   "setting.require_login.label": "Require Home Assistant login",

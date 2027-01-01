@@ -192,7 +192,7 @@
             days_between_backups: 3, backup_time_of_day: "02:00", max_backups_in_ha: 4, max_backups_in_proton_drive: 4,
             backup_name: "Full Backup {year}-{month}-{day} {hr24}:{min}:{sec}", backup_password: "",
             delete_before_new_backup: false, call_backup_snapshot: false,
-            enable_proton_upload: true, proton_folder_name: "Home Assistant Backups", delete_after_upload: false, permanently_delete: true,
+            enable_proton_upload: true, proton_root: "/my-files", proton_folder_name: "Home Assistant Backups", delete_after_upload: false, permanently_delete: true,
             proton_drive_timeout_seconds: 120, proton_transfer_timeout_seconds: 3600,
             exclude_folders: "", exclude_addons: "", exclude_ha_database: false,
             generational_days: 0, generational_weeks: 0, generational_months: 0, generational_years: 0,
@@ -209,7 +209,7 @@
           defaults: {
             days_between_backups: 3, max_backups_in_ha: 4, max_backups_in_proton_drive: 4, accent_color: "#1a5fb4",
             background_color: "#0b1020", backup_name: "Full Backup {year}-{month}-{day} {hr24}:{min}:{sec}", port: 1627,
-            log_level: "INFO", console_log_level: "INFO", proton_folder_name: "Home Assistant Backups"
+            log_level: "INFO", console_log_level: "INFO", proton_folder_name: "Home Assistant Backups", proton_root: "/my-files"
           },
           folders: [
             { slug: "homeassistant", name: "Home Assistant Configuration", description: "Your config directory, eg configuration.yaml" },

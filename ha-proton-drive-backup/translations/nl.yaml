@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Proton Drive-map
     description: Map onder de hoofdmap van Proton Drive waar back-ups worden opgeslagen. Gebruik / voor submappen, bijv. backups/ha. Gebruik hiervoor een eigen map.
+  proton_root:
+    name: Drive-locatie
+    description: Welk deel van Proton Drive de back-upmap bevat. Mijn bestanden (privé) is de schijf van je eigen account; Met mij gedeeld is een map die is gedeeld met het aangemelde account.
   proton_cli_path:
     name: Pad naar de proton-drive-CLI
     description: Pad naar de meegeleverde Proton Drive-CLI.

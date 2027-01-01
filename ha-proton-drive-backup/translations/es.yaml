@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Carpeta de Proton Drive
     description: Carpeta, bajo la raíz de Proton Drive, donde se guardan las copias. Usa / para anidar carpetas, p. ej. backups/ha. Usa una carpeta solo para esto.
+  proton_root:
+    name: Ubicación de Drive
+    description: Qué parte de Proton Drive contiene la carpeta de copias. Mis archivos (privado) es el disco de tu propia cuenta; Compartido conmigo es una carpeta compartida con la cuenta iniciada.
   proton_cli_path:
     name: Ruta de la CLI proton-drive
     description: Ruta de la CLI de Proton Drive incluida.

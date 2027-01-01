@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "CLI-time-out (seconden)",
   "setting.proton_folder_name.help": "Map in je Proton Drive waar back-ups worden opgeslagen. Gebruik / voor submappen, bijv. backups/ha.",
   "setting.proton_folder_name.label": "Proton-mappad",
+  "setting.proton_root.help": "Welk deel van Proton Drive de back-upmap bevat: je eigen bestanden (Mijn bestanden) of een map die met het aangemelde account is gedeeld.",
+  "setting.proton_root.label": "Drive-locatie",
   "setting.proton_transfer_timeout_seconds.help": "Hoe lang er op één upload of download wordt gewacht.",
   "setting.proton_transfer_timeout_seconds.label": "Time-out voor overdracht (seconden)",
   "setting.require_login.label": "Inloggen bij Home Assistant vereisen",

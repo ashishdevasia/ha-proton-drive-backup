@@ -8,7 +8,6 @@ from backup.config import Config, Setting
 from backup.const import SOURCE_PROTON_DRIVE
 from backup.exceptions import LogicError, UploadFailed
 from backup.proton.protonsource import ProtonSource
-from backup.proton.protoncli import PROTON_ROOT
 from backup.proton.exceptions import ProtonNotAuthenticated, ProtonError
 from backup.model.protonbackup import (ProtonBackup, TAR_SUFFIX, METADATA_SUFFIX,
                                        PROP_RETAINED)
@@ -45,6 +44,16 @@ def test_identity(tmp_path):
     assert src.folderName() == "HA Backups"
     assert src.folderPath() == "/my-files/HA Backups"
     assert src.maxCount() == Config().get(Setting.MAX_BACKUPS_IN_PROTON_DRIVE)
+
+
+def test_folder_path_uses_configured_root(tmp_path):
+    src, _ = make_source(tmp_path)
+    # Default (private) root.
+    assert src.folderPath() == "/my-files/HA Backups"
+    # A folder shared with the signed-in account.
+    src.config.override(Setting.PROTON_ROOT, "/shared-with-me")
+    assert src.folderPath() == "/shared-with-me/HA Backups"
+    assert src._proton_root() == "/shared-with-me"
 
 
 def test_enabled_reflects_auth(tmp_path):
@@ -178,7 +187,7 @@ def test_folder_name_rejects_dot_traversal(tmp_path):
     for traversal in (".", "..", "..."):
         src.config.override(Setting.PROTON_FOLDER_NAME, traversal)
         assert src.folderName() == "Home Assistant Backups"
-        assert src.folderPath() == PROTON_ROOT + "/Home Assistant Backups"
+        assert src.folderPath() == "/my-files/Home Assistant Backups"
     # Dot and empty segments are dropped from nested paths too.
     src.config.override(Setting.PROTON_FOLDER_NAME, "a//./../b")
     assert src.folderSegments() == ["a", "b"]

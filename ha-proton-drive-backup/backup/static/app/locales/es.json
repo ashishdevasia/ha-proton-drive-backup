@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "Tiempo de espera de la CLI (segundos)",
   "setting.proton_folder_name.help": "Carpeta de tu Proton Drive donde se guardan las copias. Usa / para anidar carpetas, p. ej. backups/ha.",
   "setting.proton_folder_name.label": "Ruta de la carpeta en Proton",
+  "setting.proton_root.help": "Qué parte de Proton Drive contiene la carpeta de copias: tus propios archivos (Mis archivos) o una carpeta compartida con la cuenta iniciada.",
+  "setting.proton_root.label": "Ubicación de Drive",
   "setting.proton_transfer_timeout_seconds.help": "Cuánto esperar a una sola subida o descarga.",
   "setting.proton_transfer_timeout_seconds.label": "Tiempo de espera de transferencia (segundos)",
   "setting.require_login.label": "Exigir inicio de sesión de Home Assistant",

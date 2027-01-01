@@ -110,6 +110,9 @@ configuration:
   proton_folder_name:
     name: Proton Drive ഫോൾഡർ
     description: ബാക്കപ്പുകൾ സൂക്ഷിക്കുന്ന, Proton Drive-ന്റെ റൂട്ടിന് താഴെയുള്ള ഫോൾഡർ. ഫോൾഡറിനുള്ളിൽ ഫോൾഡർ വേണമെങ്കിൽ / ഉപയോഗിക്കൂ, ഉദാ. backups/ha. ഇതിന് മാത്രമായി ഒരു ഫോൾഡർ കൊടുക്കൂ.
+  proton_root:
+    name: Drive സ്ഥാനം
+    description: ബാക്കപ്പ് ഫോൾഡർ സൂക്ഷിക്കുന്ന Proton Drive വിഭാഗം. എന്റെ ഫയലുകൾ (സ്വകാര്യം) നിങ്ങളുടെ അക്കൗണ്ടിന്റെ ഡ്രൈവ് ആണ്; എന്നുമായി പങ്കിട്ടത് ലോഗിൻ ചെയ്ത അക്കൗണ്ടുമായി പങ്കിട്ട ഫോൾഡറാണ്.
   proton_cli_path:
     name: proton-drive CLI പാത്ത്
     description: ആപ്പിന്റെ കൂടെയുള്ള Proton Drive CLI-യുടെ പാത്ത്.

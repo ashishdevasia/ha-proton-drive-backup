@@ -1073,6 +1073,7 @@
       id: "proton", icon: "cloud",
       fields: [
         { key: "enable_proton_upload", type: "bool" },
+        { key: "proton_root", type: "select", options: enumOpts(["/my-files", "/shared-with-me"]) },
         { key: "proton_folder_name", type: "text" },
         { key: "delete_after_upload", type: "bool" },
         { key: "permanently_delete", type: "bool" },

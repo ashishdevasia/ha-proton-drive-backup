@@ -282,6 +282,8 @@
   "setting.proton_drive_timeout_seconds.label": "CLI-timeout (sekunder)",
   "setting.proton_folder_name.help": "Mappen i din Proton Drive där backuperna sparas. Använd / för undermappar, t.ex. backups/ha.",
   "setting.proton_folder_name.label": "Sökväg till Proton-mappen",
+  "setting.proton_root.help": "Vilken del av Proton Drive som innehåller backuppmappen: dina egna filer (Mina filer) eller en mapp som delas med det inloggade kontot.",
+  "setting.proton_root.label": "Plats på Drive",
   "setting.proton_transfer_timeout_seconds.help": "Hur länge en enskild uppladdning eller nedladdning får ta.",
   "setting.proton_transfer_timeout_seconds.label": "Överföringstimeout (sekunder)",
   "setting.require_login.label": "Kräv inloggning i Home Assistant",

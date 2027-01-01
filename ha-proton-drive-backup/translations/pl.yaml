@@ -109,6 +109,9 @@ configuration:
   proton_folder_name:
     name: Folder w Proton Drive
     description: Folder w katalogu głównym Proton Drive, w którym przechowywane są kopie. Użyj /, aby zagnieżdżać foldery, np. backups/ha. Użyj do tego osobnego folderu.
+  proton_root:
+    name: Lokalizacja Drive
+    description: Która część Proton Drive zawiera folder kopii. Moje pliki (prywatne) to dysk Twojego konta; Udostępnione dla mnie to folder udostępniony zalogowanemu kontu.
   proton_cli_path:
     name: Ścieżka do CLI proton-drive
     description: Ścieżka do dołączonego CLI Proton Drive.

@@ -290,6 +290,8 @@
   "setting.proton_drive_timeout_seconds.label": "Limit czasu CLI (sekundy)",
   "setting.proton_folder_name.help": "Folder w Twoim Proton Drive, w którym przechowywane są kopie. Użyj /, aby zagnieżdżać foldery, np. backups/ha.",
   "setting.proton_folder_name.label": "Ścieżka folderu w Proton",
+  "setting.proton_root.help": "Która część Proton Drive zawiera folder kopii: Twoje pliki (Moje pliki) lub folder udostępniony zalogowanemu kontu.",
+  "setting.proton_root.label": "Lokalizacja Drive",
   "setting.proton_transfer_timeout_seconds.help": "Jak długo czekać na pojedyncze przesłanie lub pobranie.",
   "setting.proton_transfer_timeout_seconds.label": "Limit czasu transferu (sekundy)",
   "setting.require_login.label": "Wymagaj logowania do Home Assistanta",
